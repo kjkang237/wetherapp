@@ -1,0 +1,6 @@
+{
+  "framework": "vite",
+  "installCommand": "cd weatherapp && npm install",
+  "buildCommand": "cd weatherapp && npm run build",
+  "outputDirectory": "weatherapp/dist"
+}
